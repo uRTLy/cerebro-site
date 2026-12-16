@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CEREBRO by {{COMPANY_NAME}}</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="index.html" class="brand">CEREBRO</a><nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+<main>
+<h1>CEREBRO</h1>
+<p class="lead">How {{COMPANY_NAME}} publishes to its own LinkedIn Page.</p>
+<p>Our team writes posts as files in a Git repository. Each change is reviewed, and an administrator approves an exact version. CEREBRO then publishes that version to the {{COMPANY_NAME}} LinkedIn Page at the scheduled time. It checks the result so that every approved post goes out exactly once, and it never publishes anything that was not approved.</p>
+<ol>
+  <li><strong>Write:</strong> a post with its text, images, schedule and target Page is saved as a change in Git.</li>
+  <li><strong>Review and approve:</strong> a Page administrator previews the post and the publishing plan, then approves that exact version.</li>
+  <li><strong>Publish:</strong> at the scheduled time CEREBRO posts to our Page through the LinkedIn API.</li>
+  <li><strong>Verify:</strong> CEREBRO reads our Page’s recent posts to confirm the result, and flags anything uncertain to a person instead of retrying blindly.</li>
+</ol>
+<p>CEREBRO is used only by {{COMPANY_NAME}} Page administrators, for our own Page. It is not a product offered to others.</p>
+<p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · Contact: <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a></p>
+</main>
+<footer>{{LEGAL_NAME}}</footer>
+</body>
+</html>

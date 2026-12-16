@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · CEREBRO by {{COMPANY_NAME}}</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="index.html" class="brand">CEREBRO</a><nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta">Effective date: {{EFFECTIVE_DATE}}</p>
+
+<p>This policy explains how {{LEGAL_NAME}} (“we”, “us”) processes personal data in CEREBRO, an internal tool we use to publish posts to our own LinkedIn Page, {{COMPANY_NAME}}. CEREBRO is not offered to customers or the public.</p>
+
+<h2>1. Who is responsible</h2>
+<p>The controller is {{LEGAL_NAME}}, {{REGISTERED_ADDRESS}}{{COMPANY_ID_SENTENCE}}. Contact: <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a>.</p>
+
+<h2>2. Who uses CEREBRO</h2>
+<p>Only members of our team who are administrators of the {{COMPANY_NAME}} LinkedIn Page. They connect their LinkedIn account so that CEREBRO can publish on behalf of the Page.</p>
+
+<h2>3. What data we process</h2>
+<ul>
+  <li><strong>LinkedIn account data of our Page administrators:</strong> name, LinkedIn member identifier (URN), and the list of Pages they administer, received from LinkedIn during sign-in.</li>
+  <li><strong>Access tokens</strong> issued by LinkedIn, their expiry time and granted permissions.</li>
+  <li><strong>Content of our posts:</strong> text, images and the schedule, written by our team and kept in our Git repository, together with the review and approval history (author, approver, time).</li>
+  <li><strong>Publishing records:</strong> identifiers of published posts, time of each attempt and its result, and the post data LinkedIn returns for our own Page, used to confirm whether a post was published.</li>
+</ul>
+<p>We do not collect data about LinkedIn members who view, like or comment on our posts, and we do not use LinkedIn data for advertising targeting, profiling or any purpose other than publishing our own content.</p>
+
+<h2>4. Why and on what legal basis</h2>
+<p>We process the data to publish and schedule posts on our own LinkedIn Page and to make sure each approved post is published exactly once. The legal basis is our legitimate interest in managing our company’s communication (Art. 6(1)(f) GDPR).</p>
+
+<h2>5. Where the data is stored and who receives it</h2>
+<p>CEREBRO runs on computers and servers controlled by us. Access tokens are stored only in CEREBRO’s runtime state and in our secrets manager; they are never stored in the Git repository. Data is sent to LinkedIn (LinkedIn Ireland Unlimited Company and its affiliates) to publish posts, under LinkedIn’s own terms and privacy policy. We do not sell, rent or share the data with anyone else.</p>
+
+<h2>6. How long we keep it</h2>
+<ul>
+  <li>Access tokens: until they expire, the administrator disconnects the account, or the administrator loses access to the Page, whichever comes first.</li>
+  <li>Post content and approval history: as long as our Git repository is kept, as a record of our company communication.</li>
+  <li>Publishing records: up to 12 months.</li>
+</ul>
+
+<h2>7. Your rights</h2>
+<p>You may request access to, correction or deletion of your data, restriction of processing, data portability, and you may object to processing. Write to <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a>. You can also revoke CEREBRO’s access at any time in your LinkedIn settings (Data privacy → Permitted services). You have the right to lodge a complaint with a supervisory authority{{AUTHORITY_SENTENCE}}.</p>
+
+<h2>8. Security</h2>
+<p>Access is limited to our Page administrators. Tokens are kept out of source control, connections to LinkedIn use HTTPS, and every publication requires prior approval of an exact version of the content.</p>
+
+<h2>9. Changes</h2>
+<p>We will publish any change to this policy on this page and update the effective date.</p>
+</main>
+<footer>{{LEGAL_NAME}} · <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a></footer>
+</body>
+</html>
